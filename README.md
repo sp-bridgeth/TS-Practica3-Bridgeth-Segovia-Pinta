@@ -1,6 +1,9 @@
 # Práctica Final - Teoría de Sistemas
+
 **Universidad Rey Juan Carlos**
+
 **Grado:** Ciencia, Gestión e Ingeniería de Servicios
+
 **Autor:** Bridgeth Segovia pinta
 
 ## Descripción del proyecto
